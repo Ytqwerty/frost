@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/frost/static/css/main.dbce574d.css",
-    "main.js": "/frost/static/js/main.b69acbb1.js",
+    "main.js": "/frost/static/js/main.ca883c8c.js",
     "static/media/Rectangle1.svg": "/frost/static/media/Rectangle1.5053bb7c5da1259be312cc3067b98d75.svg",
     "static/media/Rectangle3.svg": "/frost/static/media/Rectangle3.afdeec7d719206f3fe23cd542d00237c.svg",
     "static/media/Rectangle4.svg": "/frost/static/media/Rectangle4.9cf1b359f6a5da8f891039e8a9c07de5.svg",
@@ -21,10 +21,10 @@
     "static/media/left.svg": "/frost/static/media/left.e800919399c2268c76787b27b39d6895.svg",
     "static/media/checkbox.svg": "/frost/static/media/checkbox.4dcda731f5ad524a2b68.svg",
     "main.dbce574d.css.map": "/frost/static/css/main.dbce574d.css.map",
-    "main.b69acbb1.js.map": "/frost/static/js/main.b69acbb1.js.map"
+    "main.ca883c8c.js.map": "/frost/static/js/main.ca883c8c.js.map"
   },
   "entrypoints": [
     "static/css/main.dbce574d.css",
-    "static/js/main.b69acbb1.js"
+    "static/js/main.ca883c8c.js"
   ]
 }
