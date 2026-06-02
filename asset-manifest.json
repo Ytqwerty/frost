@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/frost/static/css/main.dbce574d.css",
+    "main.js": "/frost/static/js/main.b69acbb1.js",
+    "static/media/Rectangle1.svg": "/frost/static/media/Rectangle1.5053bb7c5da1259be312cc3067b98d75.svg",
+    "static/media/Rectangle3.svg": "/frost/static/media/Rectangle3.afdeec7d719206f3fe23cd542d00237c.svg",
+    "static/media/Rectangle4.svg": "/frost/static/media/Rectangle4.9cf1b359f6a5da8f891039e8a9c07de5.svg",
+    "static/media/Rectangle2.svg": "/frost/static/media/Rectangle2.664bf5e00370e93ded1192b56bbac64e.svg",
+    "static/media/Compressor.svg": "/frost/static/media/Compressor.d903b5c0830bcd6b28d14fc56c1ce0c9.svg",
+    "static/media/compressor.svg": "/frost/static/media/compressor.378ec57beadab242bfceecd7ff5249aa.svg",
+    "static/media/Frost logo.svg": "/frost/static/media/Frost logo.225dceed9dbd7f07db3719f22aa1d7d3.svg",
+    "static/media/Phone.svg": "/frost/static/media/Phone.1c503a6ded10efc54badf31e2823ea81.svg",
+    "static/media/basket.svg": "/frost/static/media/basket.4db0f805a98dc1df0c0d5220e8c78586.svg",
+    "static/media/Mail.svg": "/frost/static/media/Mail.93c190e7d2afd2d954fd24b5b6323639.svg",
+    "index.html": "/frost/index.html",
+    "static/media/Insta.svg": "/frost/static/media/Insta.1f351fdf7f7913bcae5a278c01df8e79.svg",
+    "static/media/notcheck.svg": "/frost/static/media/notcheck.38a1b8bbc2abd2befc23c353fdb3f3e5.svg",
+    "static/media/search.svg": "/frost/static/media/search.5e373436272b264ab25eb0fd357f924b.svg",
+    "static/media/check.svg": "/frost/static/media/check.dd037c8f8ee282f021a9.svg",
+    "static/media/right.svg": "/frost/static/media/right.4ec4c6c7dfac8f8e24e8f871b3fcf256.svg",
+    "static/media/left.svg": "/frost/static/media/left.e800919399c2268c76787b27b39d6895.svg",
+    "static/media/checkbox.svg": "/frost/static/media/checkbox.4dcda731f5ad524a2b68.svg",
+    "main.dbce574d.css.map": "/frost/static/css/main.dbce574d.css.map",
+    "main.b69acbb1.js.map": "/frost/static/js/main.b69acbb1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dbce574d.css",
+    "static/js/main.b69acbb1.js"
+  ]
+}
